@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zhenshisy.banfen.lab19",
+      "sha256_cert_fingerprints": [
+        "EB:EC:81:18:1F:0A:19:32:82:3B:BC:6B:A7:F2:29:9D:B5:25:CA:BA:B4:20:E3:8D:C8:A7:69:A4:3D:CD:10:1D"
+      ]
+    }
+  }
+]
